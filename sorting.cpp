@@ -6,7 +6,7 @@ using namespace std;
 int main() {
     vector<int> v = {5, 2, 8, 1, 3};
 
-    sort(v.begin(), v.end(), greater<int>());
+    sort(v.begin(), v.end());
 
     for(int x : v) {
         cout << x << " ";
